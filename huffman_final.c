@@ -44,24 +44,24 @@ int main(int argc, char *argv[]){
         printf("Operações:\n");
         printf("\t-c\tCompacta\n");
         printf("\t-d\tDescompacta\n");
-        printf("\nExemplo: ./huffman -c comprima.isso nisso.anao\n");
-        printf("\nO arquivo comprimido deve ter a extenção .anao\n");
+        printf("\nExemplo: ./huffman -c entrada.txt saida.huf\n");
+        printf("\nO arquivo comprimido deve ter a extensão .huf\n");
         return 0;
     }
     if (strcmp("-c", argv[1]) == 0){
-        if (strstr(argv[3], ".anao")){
+        if (strstr(argv[3], ".huf")){
             CompressFile(argv[2], argv[3]);
         }else{
-            printf("O arquivo comprimido deve ter a extensao '.anao'.\n");
-            printf("Exemplo: \n\t./huffman -c comprima.isso nisso.anao\n");
+            printf("O arquivo comprimido deve ter a extensao '.huf'.\n");
+            printf("Exemplo: \n\t./huffman -c entrada.txt saida.huf\n");
             return 0;
         }
     }else if (strcmp("-d", argv[1]) == 0){
-        if (strstr(argv[2], ".anao"))
+        if (strstr(argv[2], ".huf"))
            DecompressFile(argv[2], argv[3]);
         else{
-            printf("O arquivo a ser descomprimido deve ter a extensao '.anao'.\n");
-            printf("Exemplo: \n\t./huffman -d descomprime.anao nisso.extensao\n");
+            printf("O arquivo a ser descomprimido deve ter a extensao '.huf'.\n");
+            printf("Exemplo: \n\t./huffman -d saida.huf restaurado.txt\n");
             return 0;
         }
     }else{
@@ -69,7 +69,7 @@ int main(int argc, char *argv[]){
         printf("Operações:\n");
         printf("\t-c\tCompacta\n");
         printf("\t-d\tDescompacta\n");
-        printf("\nExemplo: ./huffman -c comprima.isso nisso.anao\n");
+        printf("\nExemplo: ./huffman -c entrada.txt saida.huf\n");
         return 0;
     }
     return 0;
@@ -107,7 +107,7 @@ void CompressFile(const char *arquivoEntrada, const char *arquivoSaida){
     system("echo \"\\e[1;32mArquivo COMPACTADO!!!\\e[0m\"");
     printf("\n");
     system("echo \"\\e[1;33m\"");
-    printf("Matheus Amorim\nHuffman (Atividade Avaliativa) 7.0.1\nFinalmente funcionou!\n\n");
+    printf("Matheus Amorim\nCompressor de Huffman\n\n");
     system("echo \"\\e[0m\"");
     //
     fclose(entrada);
@@ -256,7 +256,7 @@ void DecompressFile(const char *arquivoEntrada, const char *arquivoSaida){
     system("echo \"\\e[1;32mArquivo DESCOMPACTADO!!!\\e[0m\"");
     printf("\n");
     system("echo \"\\e[1;35m\"");
-    printf("Matheus Amorim\nHuffman (Atividade Avaliativa) 7.0.1\nFinalmente funcionou!\n\n");
+    printf("Matheus Amorim\nCompressor de Huffman\n\n");
     system("echo \"\\e[0m\"");
     //
     fclose(saida);
