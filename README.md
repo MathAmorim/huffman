@@ -15,15 +15,15 @@ gcc huffman_final.c -o huffman
 ```
 
 ### Operações
-- `-c`: Compacta o arquivo de entrada (o arquivo de saída deve usar a extensão `.huf`).
-- `-d`: Descompacta um arquivo `.huf` para o arquivo de saída informado.
+- `-c`: Compacta o arquivo de entrada (o arquivo de saída deve usar a extensão `.anao`).
+- `-d`: Descompacta um arquivo `.anao` para o arquivo de saída informado.
 
 ### Exemplos
 
 ```bash
 # Compactar
-./huffman -c entrada.txt saida.huf
+./huffman -c entrada.txt saida.anao
 
 # Descompactar
-./huffman -d saida.huf restaurado.txt
+./huffman -d saida.anao restaurado.txt
 ```
