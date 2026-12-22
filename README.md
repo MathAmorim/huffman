@@ -1,16 +1,29 @@
 # Algoritmo de Huffman
 
-# Operações:\n");
+Implementação em C de um compressor e descompressor de arquivos sem perdas utilizando a codificação de Huffman.
 
-  -c Compacta
-  
-  -d Descompacta
+## Compilação
 
-  
-# Exemplo: ./huffman -c comprima.isso nisso.anao
+```bash
+gcc huffman_final.c -o huffman
+```
 
-# O arquivo comprimido deve ter a extenção '.anao'
+## Uso
 
-# O arquivo a ser descomprimido deve ter a extensao '.anao'.
+```bash
+./huffman [OPERAÇÃO] [ARQUIVO_ENTRADA] [ARQUIVO_SAÍDA]
+```
 
-# Exemplo: ./huffman -d descomprime.anao nisso.extensao
+### Operações
+- `-c`: Compacta o arquivo de entrada (o arquivo de saída deve usar a extensão `.huf`).
+- `-d`: Descompacta um arquivo `.huf` para o arquivo de saída informado.
+
+### Exemplos
+
+```bash
+# Compactar
+./huffman -c entrada.txt saida.huf
+
+# Descompactar
+./huffman -d saida.huf restaurado.txt
+```
